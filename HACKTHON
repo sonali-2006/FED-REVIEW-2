@@ -1,0 +1,210 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <style>
+    body {font-family: Arial, sans-serif; background:#f0f0f0; text-align:center; padding:2rem;}
+    h1 {color:#333;}
+    .section {margin:1rem auto; padding:1rem; width:60%; background:white; border-radius:10px; box-shadow:0 3px 6px rgba(0,0,0,0.1);}
+    button {padding:0.5rem 1rem; margin:0.5rem; border:none; border-radius:5px; background:#333; color:white; cursor:pointer;}
+  </style>
+</head>
+<body>
+  <h1>Admin Dashboard</h1>
+
+  <div class="section">
+    <h2>👥 User Management</h2>
+    <p>Assign roles and manage users securely.</p>
+    <button>Manage Users</button>
+  </div>
+
+  <div class="section">
+    <h2>📢 Content Management</h2>
+    <p>Update legal rights, helpline numbers, and resources.</p>
+    <button>Update Content</button>
+  </div>
+
+  <div class="section">
+    <h2>🔒 Security Settings</h2>
+    <p>Ensure data privacy and monitor activity logs.</p>
+    <button>Configure Security</button>
+  </div>
+
+  <a href="index.html">⬅ Back to Home</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Counsellor Dashboard</title>
+  <style>
+    body {font-family: Arial, sans-serif; background:#f9fff9; text-align:center; padding:2rem;}
+    h1 {color:#2b7a2b;}
+    .section {margin:1rem auto; padding:1rem; width:60%; background:white; border-radius:10px; box-shadow:0 3px 6px rgba(0,0,0,0.1);}
+    button {padding:0.5rem 1rem; margin:0.5rem; border:none; border-radius:5px; background:#2b7a2b; color:white; cursor:pointer;}
+  </style>
+</head>
+<body>
+  <h1>Counsellor Dashboard</h1>
+
+  <div class="section">
+    <h2>👥 Assigned Cases</h2>
+    <p>View and manage survivors assigned to you.</p>
+    <button>View Cases</button>
+  </div>
+
+  <div class="section">
+    <h2>💬 Counselling Support</h2>
+    <p>Chat or schedule sessions with survivors.</p>
+    <button>Start Session</button>
+  </div>
+
+  <div class="section">
+    <h2>📊 Progress Tracking</h2>
+    <p>Update survivor progress and notes.</p>
+    <button>Update Records</button>
+  </div>
+
+  <a href="index.html">⬅ Back to Home</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Domestic Violence Support Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f6fa; text-align:center;}
+    header {background:#5a3d9c; color:white; padding:1rem;}
+    .container {padding:2rem;}
+    .card {display:inline-block; width:250px; margin:1rem; padding:1.5rem; border-radius:10px; background:white; box-shadow:0 3px 6px rgba(0,0,0,0.1);}
+    .card h3 {color:#5a3d9c;}
+    .card a {display:inline-block; margin-top:1rem; padding:0.5rem 1rem; background:#5a3d9c; color:white; text-decoration:none; border-radius:6px;}
+    .sos-btn {padding:1rem 2rem; font-size:1.2rem; font-weight:bold; background:red; color:white; border:none; border-radius:8px; cursor:pointer; margin-top:2rem;}
+    footer {background:#5a3d9c; color:white; padding:1rem; margin-top:2rem;}
+  </style>
+</head>
+<body>
+<header>
+  <h1>🌍 Domestic Violence Support Platform</h1>
+  <p>Support • Legal Rights • Counselling • Safety</p>
+</header>
+
+<div class="container">
+  <h2>Select Your Role</h2>
+
+  <div class="card">
+    <h3>Victim / Survivor</h3>
+    <p>Access resources, seek help, connect with counsellors.</p>
+    <a href="victim.html">Enter</a>
+  </div>
+
+  <div class="card">
+    <h3>Counsellor</h3>
+    <p>Provide support, guidance, and track survivor progress.</p>
+    <a href="counsellor.html">Enter</a>
+  </div>
+
+  <div class="card">
+    <h3>Legal Advisor</h3>
+    <p>Offer legal advice, update resources, assist actions.</p>
+    <a href="legal.html">Enter</a>
+  </div>
+
+  <div class="card">
+    <h3>Admin</h3>
+    <p>Manage content, users, and ensure data security.</p>
+    <a href="admin.html">Enter</a>
+  </div>
+
+  <h2>Emergency Help</h2>
+  <button class="sos-btn" onclick="sosCall()">🚨 SOS – Get Help Now</button>
+</div>
+
+<footer>
+  <p>© 2025 Gender-Responsive Support Platform | Confidential & Secure</p>
+</footer>
+
+<script>
+  function sosCall() {
+    alert("Calling Emergency Helpline: 112");
+    // Uncomment below line for real call in mobile
+    // window.location.href = "tel:112";
+  }
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Legal Advisor Dashboard</title>
+  <style>
+    body {font-family: Arial, sans-serif; background:#fff9f9; text-align:center; padding:2rem;}
+    h1 {color:#b02a37;}
+    .section {margin:1rem auto; padding:1rem; width:60%; background:white; border-radius:10px; box-shadow:0 3px 6px rgba(0,0,0,0.1);}
+    button {padding:0.5rem 1rem; margin:0.5rem; border:none; border-radius:5px; background:#b02a37; color:white; cursor:pointer;}
+  </style>
+</head>
+<body>
+  <h1>Legal Advisor Dashboard</h1>
+
+  <div class="section">
+    <h2>📜 Legal Resources</h2>
+    <p>Update laws, rights, and case details.</p>
+    <button>Update Library</button>
+  </div>
+
+  <div class="section">
+    <h2>⚖️ Legal Assistance</h2>
+    <p>Provide advice or assist with filing cases.</p>
+    <button>Assist Victim</button>
+  </div>
+
+  <a href="index.html">⬅ Back to Home</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Victim Dashboard</title>
+  <style>
+    body {font-family: Arial, sans-serif; background:#f9f9ff; text-align:center; padding:2rem;}
+    h1 {color:#5a3d9c;}
+    .section {margin:1rem auto; padding:1rem; width:60%; background:white; border-radius:10px; box-shadow:0 3px 6px rgba(0,0,0,0.1);}
+    button {padding:0.5rem 1rem; margin:0.5rem; border:none; border-radius:5px; background:#5a3d9c; color:white; cursor:pointer;}
+    .sos {background:red;}
+  </style>
+</head>
+<body>
+  <h1>Victim / Survivor Dashboard</h1>
+
+  <div class="section">
+    <h2>📜 Legal Rights</h2>
+    <p>Know your rights under Domestic Violence Act, IPC laws, and protection measures.</p>
+    <button>Read More</button>
+  </div>
+
+  <div class="section">
+    <h2>🩺 Health & Safety</h2>
+    <p>Access hospitals, mental health resources, and emergency services.</p>
+    <button>Find Services</button>
+  </div>
+
+  <div class="section">
+    <h2>💬 Counsellor Support</h2>
+    <p>Chat with counsellors or request a callback.</p>
+    <button>Start Chat</button>
+  </div>
+
+  <div class="section">
+    <button class="sos" onclick="alert('Emergency Helpline: 112 Called!')">🚨 SOS Emergency</button>
+  </div>
+
+  <a href="index.html">⬅ Back to Home</a>
+</body>
+</html>
